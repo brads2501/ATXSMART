@@ -1,0 +1,34 @@
+.config-container {
+  padding: 30px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.config-container h2 {
+  color: #1a2b49;
+  margin-bottom: 30px;
+}
+
+.config-container section {
+  margin-bottom: 40px;
+}
+
+.config-container h3 {
+  color: #1a2b49;
+  margin-bottom: 15px;
+}
+
+.config-container label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.config-container input,
+.config-container select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}

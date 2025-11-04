@@ -1,0 +1,60 @@
+.comedouros-container {
+  padding: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px 0;
+  background-color: #1a2b49;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0e1a33;
+}
+
+.formulario-comedouro input {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.lista-comedouros {
+  margin-top: 20px;
+}
+
+.comedouro-card {
+  background-color: #1a2b49;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.comedouro-card .excluir {
+  background-color: crimson;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+.botao-status {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: white;
+  color: #1a2b49;
+  font-weight: bold;
+}
+
+.botao-status:hover {
+  background-color: #ecf0f1;
+}

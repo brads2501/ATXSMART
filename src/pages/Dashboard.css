@@ -1,0 +1,16 @@
+.dashboard-container {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 220px;
+  padding: 40px;
+  flex-grow: 1;
+  background-color: #f0f4f5;
+  min-height: 100vh;
+}
+
+.main-content h1 {
+  color: #1a2b49;
+  font-size: 32px;
+}

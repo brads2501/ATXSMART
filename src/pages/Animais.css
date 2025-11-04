@@ -1,0 +1,46 @@
+.animais-container {
+  padding: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px 0;
+  background-color: #1a2b49;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0e1a33;
+}
+
+.formulario-animal input {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.lista-animais {
+  margin-top: 20px;
+}
+
+.animal-card {
+  background-color: #1a2b49;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.animal-card .excluir {
+  background-color: crimson;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
